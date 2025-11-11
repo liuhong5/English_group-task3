@@ -1,0 +1,630 @@
+/* 全局样式重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft YaHei', Arial, sans-serif;
+    line-height: 1.8;
+    color: #333;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    min-height: 100vh;
+    font-size: 1.1rem;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* 游戏标题 */
+.game-header {
+    text-align: center;
+    padding: 40px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    margin-bottom: 30px;
+    backdrop-filter: blur(10px);
+}
+
+/* 英文文本样式 */
+.en-text {
+    display: block;
+    color: #83c5be;
+    margin-top: 5px;
+    font-size: 1.8em;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.game-header h1 {
+    font-size: 4rem;
+    color: #fff;
+    margin-bottom: 15px;
+    text-shadow: 0 0 25px rgba(0, 255, 255, 0.7);
+    letter-spacing: 3px;
+    animation: pulse 3s infinite;
+}
+
+.game-header p {
+    font-size: 1.5rem;
+    color: #b0e0e6;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* 游戏主界面 */
+.game-main {
+    position: relative;
+    min-height: 600px;
+}
+
+/* 屏幕通用样式 */
+.screen {
+    display: none;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.5s ease;
+}
+
+.screen.active {
+    display: block;
+}
+
+/* 开始界面 */
+#start-screen {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-image {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="%231a1a2e"/><path d="M50 10 L90 40 L90 60 L50 90 L10 60 L10 40 Z" fill="%2316213e" stroke="%2300ffff" stroke-width="1" opacity="0.3"/><circle cx="50" cy="50" r="10" fill="%2300ffff" opacity="0.5"/></svg>');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-stars {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(2px 2px at 20px 30px, #ffffff, rgba(0, 0, 0, 0)),
+                      radial-gradient(2px 2px at 40px 70px, #ffffff, rgba(0, 0, 0, 0)),
+                      radial-gradient(1px 1px at 90px 40px, #ffffff, rgba(0, 0, 0, 0)),
+                      radial-gradient(1px 1px at 130px 80px, #ffffff, rgba(0, 0, 0, 0)),
+                      radial-gradient(2px 2px at 160px 120px, #ffffff, rgba(0, 0, 0, 0));
+    background-repeat: repeat;
+    background-size: 200px 200px;
+    animation: twinkle 5s infinite;
+    pointer-events: none;
+}
+
+@keyframes twinkle {
+    0% { opacity: 0.4; }
+    50% { opacity: 1; }
+    100% { opacity: 0.4; }
+}
+
+.hero-text {
+    text-align: center;
+    color: white;
+    padding: 40px;
+    max-width: 900px;
+    background-color: rgba(26, 26, 46, 0.8);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 2;
+    animation: fadeIn 1s ease-out;
+}
+
+.hero-text h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow: 0 0 25px rgba(0, 255, 255, 0.7);
+}
+
+.hero-text p {
+    font-size: 1.4rem;
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 按钮样式 */
+.btn-primary {
+    background: linear-gradient(45deg, #00bcd4, #0097a7);
+    color: white;
+    border: none;
+    padding: 20px 40px;
+    font-size: 1.5rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(0, 188, 212, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0, 188, 212, 0.5);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #00bcd4;
+    border: 2px solid #00bcd4;
+    padding: 12px 25px;
+    font-size: 1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background: rgba(0, 188, 212, 0.1);
+}
+
+/* 关卡头部 */
+.level-header {
+    margin-bottom: 30px;
+}
+
+.level-header h2 {
+    color: #00bcd4;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.level-header h2 i {
+    margin-right: 15px;
+    font-size: 2.2rem;
+}
+
+.progress-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.progress-bar {
+    flex: 1;
+    height: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+    overflow: hidden;
+    margin-right: 20px;
+}
+
+.progress {
+    height: 100%;
+    background: linear-gradient(90deg, #00bcd4, #0097a7);
+    transition: width 0.3s ease;
+}
+
+.level-time {
+    color: #00bcd4;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* 教育背景关卡 */
+.education-path {
+    margin-top: 30px;
+}
+
+.timeline {
+    position: relative;
+    padding: 20px 0;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, #00bcd4, transparent);
+    transform: translateX(-50%);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 40px;
+    width: 45%;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.timeline-item:nth-child(odd) {
+    left: 0;
+}
+
+.timeline-item:nth-child(even) {
+    left: 55%;
+}
+
+.timeline-item:hover {
+    transform: translateY(-5px);
+    background: rgba(0, 188, 212, 0.1);
+    box-shadow: 0 10px 20px rgba(0, 188, 212, 0.1);
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: #00bcd4;
+    border-radius: 50%;
+    top: 30px;
+    z-index: 1;
+}
+
+.timeline-item:nth-child(odd)::before {
+    right: -55px;
+}
+
+.timeline-item:nth-child(even)::before {
+    left: -55px;
+}
+
+.timeline-content h3 {
+    color: #00bcd4;
+    margin-bottom: 10px;
+}
+
+.timeline-content p {
+    color: #b0e0e6;
+}
+
+/* 工作经历关卡 */
+.work-achievements {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.achievement-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.achievement-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 188, 212, 0.1);
+    background: rgba(0, 188, 212, 0.05);
+}
+
+.achievement-icon {
+    font-size: 3rem;
+    color: #00bcd4;
+    margin-bottom: 20px;
+}
+
+.achievement-card h3 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.achievement-card p {
+    color: #b0e0e6;
+}
+
+/* 航天员经历关卡 */
+.space-mission {
+    margin-top: 30px;
+}
+
+.mission-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.mission-phase {
+    display: flex;
+    align-items: flex-start;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.mission-phase:hover {
+    background: rgba(0, 188, 212, 0.1);
+}
+
+.phase-number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #00bcd4;
+    background: rgba(0, 188, 212, 0.1);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    flex-shrink: 0;
+}
+
+.mission-phase h3 {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.mission-phase p {
+    color: #b0e0e6;
+}
+
+/* 主要成就关卡 */
+.achievements-display {
+    margin-top: 30px;
+}
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.achievement-item {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.achievement-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 188, 212, 0.1);
+    background: rgba(0, 188, 212, 0.05);
+}
+
+.achievement-badge {
+    font-size: 2.5rem;
+    color: #00bcd4;
+    margin-bottom: 15px;
+}
+
+.achievement-item h3 {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.achievement-item p {
+    color: #b0e0e6;
+    font-size: 0.95rem;
+}
+
+/* 任务样式 */
+.task {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.task p {
+    color: #fff !important;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.task-btn {
+    background: linear-gradient(45deg, #00bcd4, #0097a7);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.task-btn:hover {
+    transform: scale(1.05);
+}
+
+/* 关卡完成界面 */
+.level-completion {
+    text-align: center;
+    padding: 40px;
+    background: rgba(0, 255, 127, 0.1);
+    border-radius: 20px;
+    margin-top: 40px;
+    border: 1px solid rgba(0, 255, 127, 0.3);
+}
+
+.level-completion h3 {
+    color: #00ff7f;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.level-completion p {
+    color: #fff;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+.next-level-btn {
+    background: linear-gradient(45deg, #00ff7f, #00cc66);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.next-level-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 255, 127, 0.3);
+}
+
+/* 模态框样式 */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: #1a1a2e;
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+    width: 90%;
+    border: 1px solid rgba(0, 188, 212, 0.3);
+    box-shadow: 0 0 50px rgba(0, 188, 212, 0.2);
+}
+
+.modal-content h3 {
+    color: #00bcd4;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.modal-body {
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+/* 游戏底部 */
+.game-footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    color: #b0e0e6;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .game-header h1 {
+        font-size: 2.2rem;
+    }
+    
+    .hero-text h2 {
+        font-size: 2rem;
+    }
+    
+    .timeline::before {
+        left: 40px;
+    }
+    
+    .timeline-item {
+        width: calc(100% - 80px);
+        left: 80px !important;
+    }
+    
+    .timeline-item::before {
+        left: -50px !important;
+        right: auto !important;
+    }
+    
+    .mission-phase {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .phase-number {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+    
+    .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 动画效果 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.screen.active {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* 星星背景效果 */
+body::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        radial-gradient(2px 2px at 20px 30px, rgba(255, 255, 255, 0.2), transparent),
+        radial-gradient(2px 2px at 40px 70px, rgba(255, 255, 255, 0.15), transparent),
+        radial-gradient(1px 1px at 90px 40px, rgba(255, 255, 255, 0.1), transparent),
+        radial-gradient(1px 1px at 130px 80px, rgba(255, 255, 255, 0.1), transparent);
+    background-repeat: repeat;
+    background-size: 200px 200px;
+    pointer-events: none;
+    z-index: -1;
+}

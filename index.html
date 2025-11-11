@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>航天逐梦 - 桂海潮的航天之旅 | Space Journey - Gui Haichao's Story</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 游戏标题 -->
+        <header class="game-header">
+            <h1>航天逐梦 <span class="en-text">Space Journey</span></h1>
+            <p>跟随桂海潮博士的脚步，开启航天之旅</p>
+            <p class="en-text">Follow Dr. Gui Haichao's footsteps to the stars</p>
+        </header>
+
+        <!-- 游戏主界面 -->
+        <main class="game-main">
+            <!-- 游戏开始界面 -->
+            <section id="start-screen" class="screen active">
+                <div class="hero-image">
+                    <div class="hero-stars"></div>
+                    <div class="hero-text">
+                        <h2>踏上航天征程</h2>
+                        <p class="en-text">Begin Your Space Journey</p>
+                        <p>从北航本硕博连读，到成为航天员，探索宇宙奥秘</p>
+                        <p class="en-text">From Beihang University to becoming an astronaut, exploring cosmic mysteries</p>
+                        <button id="start-btn" class="btn-primary">开始旅程 <span class="en-text">Start Journey</span></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 教育背景关卡 -->
+            <section id="education-level" class="screen">
+                <div class="level-header">
+                    <h2><i class="fas fa-graduation-cap"></i> 教育背景 <span class="en-text">Education Background</span></h2>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 0%"></div>
+                        </div>
+                        <span class="level-time">00:00</span>
+                    </div>
+                </div>
+                <div class="level-content">
+                    <div class="education-path">
+                        <div class="timeline">
+                            <div class="timeline-item" data-year="2005">
+                                <div class="timeline-content">
+                                    <div class="year-badge">2005</div>
+                                    <h3>北航入学</h3>
+                                    <p class="en-text">Enrolled in Beihang University</p>
+                                    <p>开始在北京航空航天大学宇航学院的本硕博连读之旅</p>
+                                    <p class="en-text">Started integrated Bachelor's, Master's and PhD program at School of Astronautics</p>
+                                    <div class="task">
+                                        <p>任务：完成学业挑战，收集知识能量</p>
+                                        <p class="en-text">Task: Complete academic challenges, gather knowledge</p>
+                                        <button class="task-btn">开始模拟 <span class="en-text">Start Simulation</span></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-year="2014">
+                                <div class="timeline-content">
+                                    <div class="year-badge">2014</div>
+                                    <h3>获得博士学位</h3>
+                                    <p class="en-text">Earned PhD Degree</p>
+                                    <p>成功获得工学博士学位</p>
+                                    <p class="en-text">Successfully obtained Doctor of Engineering degree</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-year="2014">
+                                <div class="timeline-content">
+                                    <div class="year-badge">2014</div>
+                                    <h3>加拿大博士后</h3>
+                                    <p class="en-text">Postdoctoral Research in Canada</p>
+                                    <p>在加拿大约克大学从事博士后研究</p>
+                                    <p class="en-text">Pursued postdoctoral research at York University, Canada</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-year="2016">
+                                <div class="timeline-content">
+                                    <div class="year-badge">2016</div>
+                                    <h3>瑞尔森大学</h3>
+                                    <p class="en-text">Ryerson University</p>
+                                    <p>在加拿大瑞尔森大学继续博士后研究</p>
+                                    <p class="en-text">Continued postdoctoral research at Ryerson University, Canada</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="level-completion" style="display: none;">
+                        <h3>🎉 教育阶段完成！</h3>
+                        <p class="en-text">Education Stage Completed!</p>
+                        <p>你成功完成了学术之旅，准备迈向新的挑战！</p>
+                        <p class="en-text">You've successfully completed the academic journey, ready for new challenges!</p>
+                        <button class="next-level-btn">进入工作经历 <span class="en-text">Next: Work Experience</span></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 工作经历关卡 -->
+            <section id="work-level" class="screen">
+                <div class="level-header">
+                    <h2><i class="fas fa-briefcase"></i> 工作经历 <span class="en-text">Work Experience</span></h2>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 0%"></div>
+                        </div>
+                        <span class="level-time">00:00</span>
+                    </div>
+                </div>
+                <div class="level-content">
+                    <div class="work-achievements">
+                        <div class="achievement-card">
+                            <div class="achievement-icon"><i class="fas fa-rocket"></i></div>
+                            <h3>卓越百人计划</h3>
+                            <p class="en-text">Distinguished Hundred Talents Program</p>
+                            <p>2017年9月，入选北航"卓越百人"青年人才引进计划</p>
+                            <p class="en-text">September 2017, selected for Beihang's "Distinguished Hundred Talents" youth talent introduction program</p>
+                            <div class="task">
+                                <p>模拟：完成科研挑战，发表论文</p>
+                                <p class="en-text">Task: Complete research challenges, publish papers</p>
+                                <button class="task-btn">开始模拟 <span class="en-text">Start Simulation</span></button>
+                            </div>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-icon"><i class="fas fa-star"></i></div>
+                            <h3>青年拔尖人才</h3>
+                            <p class="en-text">Young Top Talent</p>
+                            <p>2017年12月，入选北航"青年拔尖人才支持计划"</p>
+                            <p class="en-text">December 2017, selected for Beihang's "Young Top Talent Support Program"</p>
+                        </div>
+                    </div>
+                    <div class="level-completion" style="display: none;">
+                        <h3>🎉 工作阶段完成！</h3>
+                        <p class="en-text">Work Stage Completed!</p>
+                        <p>你在科研道路上取得了显著成就，准备向太空进发！</p>
+                        <p class="en-text">You've made remarkable achievements in research, ready to head to space!</p>
+                        <button class="next-level-btn">进入航天员经历 <span class="en-text">Next: Astronaut Experience</span></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 航天员经历关卡 -->
+            <section id="astronaut-level" class="screen">
+                <div class="level-header">
+                    <h2><i class="fas fa-user-astronaut"></i> 航天员经历 <span class="en-text">Astronaut Experience</span></h2>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 0%"></div>
+                        </div>
+                        <span class="level-time">00:00</span>
+                    </div>
+                </div>
+                <div class="level-content">
+                    <div class="space-mission">
+                        <div class="mission-timeline">
+                            <div class="mission-phase">
+                                <div class="phase-number">1</div>
+                                <h3>选拔阶段</h3>
+                                <p class="en-text">Selection Phase</p>
+                                <p>2018年参与第三批预备航天员选拔，2020年成为4名载荷专家之一</p>
+                                <p class="en-text">2018: Participated in the third batch of reserve astronaut selection; 2020: Became one of four payload specialists</p>
+                                <div class="task">
+                                    <p>任务：通过严格的航天员选拔测试</p>
+                                    <p class="en-text">Task: Pass rigorous astronaut selection tests</p>
+                                    <button class="task-btn">开始挑战 <span class="en-text">Start Challenge</span></button>
+                                </div>
+                            </div>
+                            <div class="mission-phase">
+                                <div class="phase-number">2</div>
+                                <h3>任务准备</h3>
+                                <p class="en-text">Mission Preparation</p>
+                                <p>2022年入选神舟十六号载人飞行任务乘组</p>
+                                <p class="en-text">2022: Selected for Shenzhou-16 crew</p>
+                            </div>
+                            <div class="mission-phase">
+                                <div class="phase-number">3</div>
+                                <h3>太空任务</h3>
+                                <p class="en-text">Space Mission</p>
+                                <p>2023年5月30日搭乘神舟十六号进入太空，在轨驻留154天</p>
+                                <p class="en-text">May 30, 2023: Launched to space aboard Shenzhou-16; 154 days in orbit</p>
+                            </div>
+                            <div class="mission-phase">
+                                <div class="phase-number">4</div>
+                                <h3>返回地球</h3>
+                                <p class="en-text">Return to Earth</p>
+                                <p>2023年10月31日，神舟十六号返回舱成功着陆</p>
+                                <p class="en-text">October 31, 2023: Shenzhou-16 return capsule successfully landed</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="level-completion" style="display: none;">
+                        <h3>🎉 太空任务完成！</h3>
+                        <p class="en-text">Space Mission Completed!</p>
+                        <p>你成功完成了太空之旅，探索了宇宙的奥秘！</p>
+                        <p class="en-text">You've successfully completed the space journey, exploring cosmic mysteries!</p>
+                        <button class="next-level-btn">进入主要成就 <span class="en-text">Next: Major Achievements</span></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 主要成就关卡 -->
+            <section id="achievements-level" class="screen">
+                <div class="level-header">
+                    <h2><i class="fas fa-award"></i> 主要成就 <span class="en-text">Major Achievements</span></h2>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 0%"></div>
+                        </div>
+                        <span class="level-time">00:00</span>
+                    </div>
+                </div>
+                <div class="level-content">
+                    <div class="achievements-display">
+                        <div class="achievement-grid">
+                            <div class="achievement-item">
+                                <div class="achievement-badge"><i class="fas fa-scroll"></i></div>
+                                <h3>学术成果</h3>
+                                <p class="en-text">Academic Achievements</p>
+                                <p>发表学术论文50余篇，其中SCI索引论文30余篇</p>
+                                <p class="en-text">Published over 50 academic papers, including more than 30 SCI-indexed papers</p>
+                                <div class="task">
+                                    <p>任务：点亮荣誉成就</p>
+                                    <p class="en-text">Task: Light up achievements</p>
+                                    <button class="task-btn">见证荣光<span class="en-text">Witness Triumph</span></button>
+                                </div>
+                            </div>
+                            <div class="achievement-item">
+                                <div class="achievement-badge"><i class="fas fa-lightbulb"></i></div>
+                                <h3>发明专利</h3>
+                                <p class="en-text">Patents</p>
+                                <p>获国家发明专利2项</p>
+                                <p class="en-text">Received 2 national invention patents</p>
+                            </div>
+                            <div class="achievement-item">
+                                <div class="achievement-badge"><i class="fas fa-project-diagram"></i></div>
+                                <h3>科研项目</h3>
+                                <p class="en-text">Research Projects</p>
+                                <p>主持科研项目十余项</p>
+                                <p class="en-text">Led more than 10 research projects</p>
+                            </div>
+                            <div class="achievement-item">
+                                <div class="achievement-badge"><i class="fas fa-medal"></i></div>
+                                <h3>英雄航天员</h3>
+                                <p class="en-text">Heroic Astronaut</p>
+                                <p>2024年被授予"英雄航天员"荣誉称号，获"三级航天功勋奖章"</p>
+                                <p class="en-text">2024: Awarded "Heroic Astronaut" title and "Third Class Aerospace Merit Medal"</p>
+                            </div>
+                            <div class="achievement-item">
+                                <div class="achievement-badge"><i class="fas fa-award"></i></div>
+                                <h3>五四奖章</h3>
+                                <p class="en-text">May Fourth Medal</p>
+                                <p>2025年获得中国青年五四奖章</p>
+                                <p class="en-text">2025: Received China Youth May Fourth Medal</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="level-completion" style="display: none;">
+                        <h3>🎉 旅程完成！</h3>
+                        <p class="en-text">Journey Completed!</p>
+                        <p>恭喜你完成了桂海潮博士的航天之旅！</p>
+                        <p class="en-text">Congratulations on completing Dr. Gui Haichao's space journey!</p>
+                        <button id="restart-btn">重新开始 <span class="en-text">Restart</span></button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- 游戏底部 -->
+        <footer class="game-footer">
+            <p>航天逐梦 - 基于桂海潮博士的真实经历设计</p>
+            <p class="en-text">Space Journey - Based on Dr. Gui Haichao's real experiences</p>
+        </footer>
+    </div>
+
+    <!-- 游戏交互弹窗 -->
+    <div id="game-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <h3 id="modal-title">挑战任务</h3>
+            <div id="modal-body">
+                <!-- 挑战内容将动态加载 -->
+            </div>
+            <div class="modal-footer">
+                <button id="modal-close" class="btn-secondary">取消</button>
+                <button id="modal-submit" class="btn-primary">完成</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
